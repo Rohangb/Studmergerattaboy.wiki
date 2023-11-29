@@ -1,0 +1,5 @@
+Welcome to the Studmergerattaboy wiki!
+![Studmerger](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho_FTHn7V4At9oGJyyx-VHjjpMlOh477VA22nULDbwdPHdrahBvCQ9JYXs7lSZLBFiU1xErAB5ZP0GHlF8dF7A2yPmTlE3d7W0OsDWOlkZW3Nl15BvpcvvxULzBfxYjoxPMAl4iK9OXjPTOrzPNa7eqs74S0PT9pBHpb8d7sxMy1mcn8IcEudhr90LPhCl/s1354/Screenshot_20231129_133020_Drive.png)
+
+
+[Studmerger](https://taknikjagat.blogspot.com/2023/11/economics-attaboy.html?m=1)
