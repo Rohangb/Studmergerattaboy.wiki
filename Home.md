@@ -3,3 +3,16 @@ Welcome to the Studmergerattaboy wiki!
 
 
 [Studmerger](https://taknikjagat.blogspot.com/2023/11/economics-attaboy.html?m=1)
+
+![Studmergerattaboy ](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguxywbngWeiSBbtVSn9M45wxLraRiqGSeGO8DB5o42B75u5Sdb4-MPSh3tzyigsyNR6qQGVCI6MM92o7nmvIpFJVdIZR8xVrm0InJ1HqDkd-wI04jbdMdyUGSI5KqWSgo11zsSjbJu9tAXituxI0pUhSPVg7N4gGw8jUETQQNYXwXnHfoho8ZluHbIVxwd/s1428/Screenshot_20231129_130358_Gallery.png)
+
+![Studmergerattaboy ](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9SzlCzZtnGwjOzI0eC5dYkBIcnvBLEDj9vcpfEVX6WsYKVn1c179fd2lQNFc2HJ-AbfymMEsU5TBPkkcVjwcqkz96_Aoni6e5Dy_fig5ncdZ-s6RxFSz1k84NoTnlg3XupOccnztlHP5sqN1MLC24yWybdedDnqmP4_63Y1yH-p2aHj1HtjvMf1AWYSX0/s1350/Screenshot_20231129_133039_Drive.png)
+
+
+![Studmergerattaboy ](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja2FztT8FzQpcbKy2durkCy9Qemd8EV9Lv-RXwlMqJuUfecX2QcvIkJ4Fn2LjrUB0jWLGES1sTR5k-Oskgb0l1GdwHzoc6-o58brp4BWRkuz1KWaER2VZFV2-jRJbAnsamGAc-2XQyYAqXhu5GcsQcfthtXn-wmqagcDZtdMEvgaOCZ1kVgBff2Xrszwy3/s1340/Screenshot_20231129_133056_Drive.png)
+
+
+![Studmergerattaboy ](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEja2FztT8FzQpcbKy2durkCy9Qemd8EV9Lv-RXwlMqJuUfecX2QcvIkJ4Fn2LjrUB0jWLGES1sTR5k-Oskgb0l1GdwHzoc6-o58brp4BWRkuz1KWaER2VZFV2-jRJbAnsamGAc-2XQyYAqXhu5GcsQcfthtXn-wmqagcDZtdMEvgaOCZ1kVgBff2Xrszwy3/s1340/Screenshot_20231129_133056_Drive.png)
+
+
+![Studmergerattaboy ](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicFXKdQPYn-_GWiFCtin4yl9RJ8q3OcvoP-pwN8S1ayfQo-49vBHVGjUAB0iiKqx4tIDYopa1t6egJrQGO5o5gCzk9yo2LD59ccoCHu_6BPszoy3YUzsmqHwSF1EJJbdHzLCIdTNDpJkwOOJaHGjx4GXRlR8nNowwjPVljBy_WwTnYSh0dfHG3kp5sju3F/s1347/Screenshot_20231129_133115_Drive.png)
